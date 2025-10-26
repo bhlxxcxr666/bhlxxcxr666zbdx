@@ -1,0 +1,21 @@
+# Python虚拟环境
+.venv/
+cora_venv/
+
+# VS Code配置
+.vscode-server/
+
+# 缓存和系统文件
+.cache/
+.bash_history
+.sudo_as_admin_successful
+.motd_shown
+.landscape/
+
+# 数据文件（如果数据很大，建议不要上传）
+# cora1.content
+# cora2.cites
+
+# Python缓存文件
+__pycache__/
+*.pyc
